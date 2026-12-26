@@ -73,12 +73,29 @@ figure{aspect-ratio:1.21}.caption{padding:60px 18px 16px;gap:12px;font-size:13px
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{header,button,.pill,footer{display:none}section,.intro,.stats{padding:20px}section{break-inside:avoid}body{print-color-adjust:exact}}
+
+.stats strong{white-space:nowrap;font-size:clamp(30px,4vw,82px)}
+.clean strong{font-size:clamp(42px,7.5vw,144px)}
+#sigiriya .pill{background:var(--lime);color:var(--ink)}
+#sigiriya .intro{padding-block:5vw}
+#sigiriya figure{min-height:380px}
+#sigiriya strong{font-size:clamp(70px,8vw,150px)}
+#future strong{font-size:clamp(48px,7vw,140px)}
+.notes{font-size:14px;line-height:1.65}
+.notes p{max-width:95ch}
+@media(max-width:720px){
+.stats strong{font-size:8vw}
+#overview div:last-child strong{font-size:6.7vw}
+#sigiriya .intro{padding-block:48px}
+#sigiriya figure{min-height:0}
+.clean strong,#future strong{font-size:13vw}
+}
 </style>
 </head>
 <body id="top">
 <header>
 <a class="brand" href="https://zeroplastic.lk/" aria-label="ZeroPlastic home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="5"/><path d="M7 34L33 6" stroke="currentColor" stroke-width="5"/></svg>ZeroPlastic</a>
-<nav aria-label="Report chapters"><a href="#people">People</a><a href="#cleanups">Cleanups</a><a href="#sigiriya">Sigiriya</a><a href="#future">2027 plans</a></nav>
+<nav aria-label="Report chapters"><a href="#people">People</a><a href="#cleanups">Cleanups</a><a href="#sigiriya">Tourism</a><a href="#future">2027 plans</a></nav>
 <a class="pill" href="https://zeroplastic.lk/zeroplastic-movement-sri-lanka.html">Get involved <span>→</span></a>
 </header>
 <main>
@@ -86,7 +103,7 @@ figure{aspect-ratio:1.21}.caption{padding:60px 18px 16px;gap:12px;font-size:13px
 <div class="intro">
 <small class="tag">ZeroPlastic Movement · Sri Lanka</small>
 <h1>Impact Report <em>2026</em></h1>
-<p>Across 19 districts, volunteers brought 303 projects to life, from local cleanups to environmental education.</p>
+<p>Across 19 districts, volunteers brought 303 projects to life, from local cleanups to environmental education. In Sigiriya, tour operators and travellers joined the effort.</p>
 <a class="pill" href="#overview">Explore the report <span>→</span></a>
 </div>
 <figure>
@@ -96,7 +113,7 @@ figure{aspect-ratio:1.21}.caption{padding:60px 18px 16px;gap:12px;font-size:13px
 </figure>
 </div>
 <div class="stats" id="overview">
-<div><strong>303</strong>Validated projects</div><div><strong>21,123</strong>Volunteer participations</div><div><strong>19</strong>Districts reached</div><div><strong>4,705 kg</strong>Waste collected</div>
+<div><strong>303</strong>Validated projects</div><div><strong>21,123</strong>Volunteer participations</div><div><strong>19</strong>Districts reached</div><div><strong>≈26,460 kg</strong>Waste removed</div>
 </div>
 <section class="pair" id="people">
 <div><small class="tag">01 / People</small><h2>Who took part?</h2>
@@ -109,29 +126,50 @@ figure{aspect-ratio:1.21}.caption{padding:60px 18px 16px;gap:12px;font-size:13px
 </div></div>
 <div><h3>Local teams, national reach</h3>
 <p>Projects came from 16 universities and institutions, alongside one national project. About 220 sponsors, partners and collaborators supported 90 projects.</p>
-<div class="rows"><div>Environmental sustainability initiatives<b>132</b></div><div>Funds raised by projects<b>LKR 5.44M</b></div></div></div>
+<div class="rows"><div>Environmental sustainability initiatives<b>132</b></div></div></div>
 </section>
 <section class="pair clean" id="cleanups">
-<div><small class="tag">02 / Cleanups</small><h2>What volunteers collected</h2><p>Across 49 cleanup projects, volunteers filled 1,054 bags. Together they collected an average of about 96 kilograms of waste per project.</p></div>
-<div><strong>4,705 kg</strong>Total waste across all cleanup locations</div>
+<div><small class="tag">02 / Cleanups</small><h2>Waste removed across Sri Lanka</h2><p>ZeroPlastic estimates that its teams removed 26,460 kg of waste overall. Project records also document 49 cleanups where volunteers filled 1,054 bags.</p></div>
+<div><strong>≈26,460 kg</strong>Estimated total waste removed in 2026</div>
 </section>
-<section class="pair" id="sigiriya">
+<section class="hero" id="sigiriya" style="padding:0">
+<div class="intro"><small class="tag">03 / Tourism in Sigiriya</small>
+<h2>From travellers <em>to tour operators</em></h2>
+<p>Through One Traveller, One Kilogram, tour operators collected plastic directly from travellers and brought it to our Sigiriya Impact Center for recycling.</p>
+<strong>8,333</strong><p>Plastic bottles collected from travel partners and visitors and recycled through the center.</p>
+<a class="pill" href="https://zeroplastic.lk/impact-center-premium.html">Visit the Impact Center <span>→</span></a></div>
+<figure><img loading="lazy" src="htmlimages/ic-lid-masks.jpg" alt="Visitors holding colourful masks made from discarded bottle lids"><figcaption class="caption">In Sigiriya, bottle lids become colourful crafts.</figcaption></figure>
+</section>
+<div class="stats" aria-label="Impact Center results">
+<div><strong>11,979</strong>Plastic alternatives sold to international travellers visiting Sri Lanka</div>
+<div><strong>2,825</strong>Reusable bowls visitors made from discarded coconut shells</div>
+<div><strong>2,799</strong>Polythene bags avoided by offering paper bags at checkout</div>
+<div><strong>≈1,000</strong>Bottle lids upcycled into crafts, including mask-shaped magnets</div>
+</div>
+<section class="pair" id="tourism">
 <div class="frame"><img class="photo" src="htmlimages/ic-hands-teaching.jpg" alt="An artisan guiding a visitor’s hands at a workbench in Sigiriya" loading="lazy"></div>
-<div><small class="tag">03 / Sigiriya Impact Center</small><h2>A second life for coconut shells</h2>
-<p>Working with local artisans, visitors turned discarded coconut shells into 2,825 reusable bowls. Travellers and travel partners also brought bottles to the center for recycling.</p>
-<div class="rows"><div>Plastic bottles collected and recycled<b>8,333</b></div><div>Alternatives to plastic products sold<b>11,979</b></div><div>Polythene bags avoided at checkout<b>2,799</b></div><div>Bottle lids upcycled into crafts<b>Nearly 1,000</b></div></div>
-<p>These are reported center totals. Their dates may extend beyond 2026.</p>
-<a class="pill" href="https://zeroplastic.lk/impact-center-premium.html">Visit the center <span>→</span></a></div>
+<div><small class="tag">04 / Global Tourism Plastics Initiative</small>
+<h2>Tourism and local livelihoods</h2>
+<p>As a signatory to the Global Tourism Plastics Initiative (GTPI), ZeroPlastic works with travellers, artisans and hospitality businesses to reduce single-use plastics.</p>
+<strong>3,000+</strong><p>Tourists took part in educational activities.</p>
+<strong>352</strong><p>Producers received support for their work on alternatives to plastic.</p>
+<p>We are also advocating for better waste management at Sigiriya, a UNESCO World Heritage site.</p></div>
 </section>
-<section class="dark pair" id="future">
-<div><small class="tag">04 / The 2027 plan</small><h2>One Traveller,<br><em>One Kilogram</em></h2></div>
-<div><strong>5,000 kg</strong><h3>Ocean plastic removal target</h3><p>For each traveller who visits the Sigiriya Impact Center and supports local artisans or buys something from the shop, we plan to remove one kilogram of ocean plastic. Reaching our goal would take 5,000 participating travellers.</p></div>
+<section class="pair dark">
+<div><small class="tag">05 / Hospitality research</small><h2>Reducing plastic in <em>Sri Lanka’s hotels</em></h2></div>
+<div><p>In Sri Lanka’s Southern Province, businesses identified cost and limited access to alternatives as the biggest barriers to switching away from single-use plastics.</p>
+<p>In a ZeroPlastic-supported study, volunteer researcher Stefanie Fausel assessed 15 four- and five-star hotels. Two met Level 1 readiness criteria and eight met entry-level criteria. These assessments measured readiness for certification.</p></div>
 </section>
-<section class="notes" aria-label="Research and reporting notes">
-<details><summary>How ready are hotels to reduce single-use plastics?</summary><p>In a 2026 University of Agder study supported by ZeroPlastic, Stefanie Fausel surveyed 152 hospitality businesses in Sri Lanka’s Southern Province and analysed 147 valid responses. Cost and access to alternatives were the most common barriers.</p><p>Of 15 hotels assessed for readiness, two met Level 1 criteria and eight met entry-level criteria. The study did not award certifications. See Fausel’s master’s thesis, section 5.3.3, table 21.</p></details>
-<details><summary>What else is ZeroPlastic working on?</summary><p>Across its broader programmes, ZeroPlastic reports supporting 352 producers of plastic alternatives and involving over 3,000 tourists in education. These figures have no confirmed annual breakdown. The movement is also advocating for better waste management at Sigiriya, a UNESCO World Heritage site.</p></details>
-<details><summary>How we counted participation and waste</summary><p>ZeroPlastic Movement supplied the 2026 project figures. Participation counts include repeat attendance. Project categories may overlap. The cleanup weight includes all waste materials and locations. The 2027 ocean plastic target is separate from the 2026 total.</p></details>
+<div class="stats">
+<div><strong>152</strong>Hospitality businesses surveyed</div><div><strong>147</strong>Valid survey responses</div><div><strong>15</strong>Hotels assessed for readiness</div><div><strong>2</strong>Hotels ready for Level 1</div>
+</div>
+<section class="pair dark" id="future">
+<div><small class="tag">06 / The 2027 plan</small><h2>One Traveller,<br><em>One Kilogram</em></h2></div>
+<div><strong>25,000 kg</strong><h3>Ocean plastic removal target</h3><p>In 2027, we plan to work with global tour operators who bring travellers to our programmes or the Sigiriya Impact Center. For each traveller who supports local artisans or makes a purchase at the center, we aim to remove one kilogram of ocean plastic.</p><p>At one kilogram per traveller, 25,000 participants would help us reach our goal.</p></div>
 </section>
+<section class="notes" aria-label="Reporting notes"><small class="tag">About the figures</small>
+<p>ZeroPlastic’s 2026 project totals count repeat attendance. Project categories may overlap. The waste estimate covers all materials. Impact Center, tourist education and producer figures are programme totals that may span more than one year.</p>
+<p>Hospitality research · Stefanie Fausel, University of Agder, 2026, master’s thesis on single-use plastics in Sri Lanka’s Southern Province, section 5.3.3, table 21.</p></section>
 </main>
 <footer><a href="https://zeroplastic.lk/">ZeroPlastic Movement · Sri Lanka →</a><a href="#top">Back to top ←</a></footer>
 <script>
