@@ -4,11 +4,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { CONTACT, EXTERNAL } from '../consts';
 import { breadcrumbSchema, organizationSchema } from '../lib/schema';
 
-// Two separate pathways, and they must not be crossed. Local volunteers
-// register through EXTERNAL.volunteerForm, the Monday form for people in Sri
-// Lanka. International applicants use the dedicated landing page at
-// /volunteer-sri-lanka, which carries the full programme detail and its own
-// embedded application form. /contact/ is for organisations, not for either.
+// Two separate pathways, and they must not be crossed. Local volunteers now
+// register inside the ZeroPlastic One app: /join/ is the download page, and
+// there is no website form for them any more. International applicants still
+// use the dedicated landing page at /volunteer-sri-lanka, which carries the
+// full programme detail and its own embedded application form, because those
+// placements are arranged individually and carry a fee. /contact/ is for
+// organisations, not for either.
 
 const LOCAL = [
   { title: 'Clean-ups', body: 'Coastal, waterway and public-space clean-up campaigns.' },
@@ -101,10 +103,15 @@ const INTERNATIONAL = [
       </div>
 
       <p class="actions">
-        <a class="button" href={EXTERNAL.volunteerForm} rel="noopener noreferrer" target="_blank">
-          Register as a Volunteer
+        <a class="button" href="/join/">
+          Register in the app
         </a>
         <a class="button button--ghost" href="/clubs/">Start a club instead</a>
+      </p>
+      <p class="registration-note">
+        Registration happens inside the ZeroPlastic One app. There is no separate website
+        form: download the app, create your profile, and join a club or volunteer
+        independently.
       </p>
       <p class="registration-note">
         Visiting Sri Lanka rather than living here? The

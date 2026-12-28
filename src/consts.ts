@@ -147,11 +147,19 @@ export const EXTERNAL = {
   /**
    * Volunteer registration for people in Sri Lanka.
    *
+   * NO LONGER LINKED FROM THE SITE. Local volunteers now register inside the
+   * ZeroPlastic One app, and /join/ is the download page that replaced this
+   * button on /volunteers/. The Monday form itself is untouched and still
+   * accepts submissions at this URL, so restoring the old flow is a one-line
+   * change here plus the button on /volunteers/. Kept rather than deleted for
+   * exactly that reason.
+   *
    * Stored as the wkf.ms short link rather than the form it currently
    * resolves to, so the form behind it can be repointed in Monday without a
-   * deploy. This is only the local pathway: international applicants use the
-   * form embedded in public/volunteer-sri-lanka.html, which posts to its own
-   * endpoint and is deliberately not routed through Monday.
+   * deploy. This was only ever the local pathway: international applicants
+   * use the form embedded in public/volunteer-sri-lanka.html, which posts to
+   * its own endpoint, is deliberately not routed through Monday, and is
+   * unchanged by the move to the app.
    */
   volunteerForm: 'https://wkf.ms/3GkxYNK',
   /**
