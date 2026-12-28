@@ -53,6 +53,7 @@ const STATIC_LANDING_PAGES = [
   '/sigiriya-craft-village/',
   '/sigiriya-sri-lanka/',
   '/sigiriya-lion-rock/',
+  '/pidurangala-rock/',
 ];
 
 export default defineConfig({
