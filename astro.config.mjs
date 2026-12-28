@@ -54,6 +54,7 @@ const STATIC_LANDING_PAGES = [
   '/sigiriya-sri-lanka/',
   '/sigiriya-lion-rock/',
   '/pidurangala-rock/',
+  '/join/',
 ];
 
 export default defineConfig({
